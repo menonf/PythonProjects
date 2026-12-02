@@ -1,0 +1,18 @@
+Position Title	Analytics Operations 
+Business Title	Associate Director
+Department	GTD – Analytics Operations Group (AOG)
+Location	London
+Role Overview
+The Associate Director within the Analytics Operations Group (AOG) contributes to the recurring production and delivery of ex-ante risk and liquidity analytics. The role acts as a subject-matter expert within AOG and works closely with Investment Risk Management to translate approved risk methodologies into controlled analytical processes that support reliable and consistent risk measurement.
+The role includes quality control, investigation of material or unexpected changes in risk and liquidity metrics, and the sourcing and reconciliation of supporting data. It involves working with the enterprise platform team, technology, data, operations, and external providers such as BlackRock to resolve production issues, address capability gaps, and improve the automation, reliability, and repeatability of workflows, supported by documentation and knowledge sharing.
+
+Primary Responsibilities
+•	Contribute to the recurring production and delivery of ex-ante risk and liquidity analytics, taking responsibility for assigned processes and working with colleagues to meet production schedules and delivery requirements.
+•	Serve as a subject-matter expert within AOG on ex-ante risk and liquidity analytics, helping colleagues understand calculation inputs, outputs, dependencies, and limitations.
+•	Work closely with Investment Risk Management to translate approved risk methodologies into robust analytical processes, assessing data, assumptions, and outputs to ensure reliable and consistent risk measurement.
+•	Perform quality control and investigate material or unexpected changes in risk and liquidity metrics, distinguishing portfolio and market-driven changes from data, configuration, or processing issues.
+•	Source, analyze, and reconcile supporting data, including holdings, security reference data, fixed income analytics, and market data, working with relevant teams to address gaps and inconsistencies.
+•	Work with the enterprise platform team to identify and address capability gaps, ensuring bespoke analytical processes are controlled, temporary and progressively transitioned to standardised solutions.
+•	Investigate production and analytical issues and coordinate resolution with other AOG colleagues, operations, technology, and external providers, including BlackRock as appropriate; communicating impact to downstream consumers and the wider team.
+•	Contribute subject-matter expertise to requirements for data delivery, storage, and downstream use, partnering with technology and data teams on implementation and testing.
+•	Help improve the automation, reliability, and repeatability of production workflows, and maintain documentation and knowledge sharing to support effective team coverage.
